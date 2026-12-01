@@ -34,39 +34,55 @@ a{color:inherit}
   <p>Política de privacidade</p>
 </div></header>
 <main>
-  <p class="resumo"><b>Resumo:</b> o Pênaltis 3D não pede conta, não mostra anúncios e não envia os seus dados para nenhum servidor. Tudo o que o jogo guarda fica só no seu celular.</p>
+  <p class="resumo"><b>Resumo:</b> o Pênaltis 3D não pede e-mail nem senha e não mostra anúncios. Para o modo online (amigos, desafios, partidas ranqueadas e ranking), e para guardar as suas moedas, o jogo cria uma conta anônima e envia ao servidor só o necessário para isso funcionar. As compras com dinheiro são feitas pela Google Play: nós nunca vemos os dados do seu cartão ou do seu pagamento. Seu nome nunca sai do celular, e você pode apagar a conta online quando quiser.</p>
 
-  <h2>O que fica guardado no seu celular</h2>
+  <h2>O que vai para o servidor (modo online)</h2>
   <ul>
-    <li>Seu time (nome, escudo, cores e jogadores), suas moedas e os jogadores que você comprou com moedas do jogo;</li>
-    <li>As configurações do jogo (qualidade gráfica, som, narração e dificuldade);</li>
-    <li>Se você preencher o PERFIL, que é opcional: nome, estado e cidade. Eles servem para o ranking da sua cidade, quando esse recurso existir, e não aparecem para outros jogadores.</li>
+    <li>Um identificador anônimo do aparelho (criado automaticamente, sem e-mail, telefone ou senha) e o seu código de amigo;</li>
+    <li>Seu time: nome, escudo, cores e jogadores escalados. Outros jogadores veem isso nas partidas online, na lista de amigos e no ranking;</li>
+    <li>Estado e cidade informados no PERFIL: usados só para montar o ranking da sua cidade. Nenhum outro jogador vê;</li>
+    <li>Sua lista de amigos, os desafios enviados e recebidos, as partidas online (lances e placar) e a sua campanha semanal (vitórias, empates e derrotas);</li>
+    <li>Quando você esteve no jogo pela última vez, para os amigos saberem se você está online;</li>
+    <li>Seu saldo de moedas e os jogadores que você comprou na loja do jogo, para que não se percam e para conferir cada compra;</li>
+    <li>O histórico das suas compras de moedas: o pacote comprado, a quantidade de moedas, a data e o código do pedido da Google Play.</li>
   </ul>
-  <p>Esses dados ficam no armazenamento do próprio aplicativo e não são enviados para o desenvolvedor nem para terceiros.</p>
+  <p>Esses dados ficam no Supabase, serviço de banco de dados na nuvem usado só para fazer o modo online e as compras funcionarem. A conexão é criptografada (HTTPS).</p>
+
+  <h2>O que fica só no seu celular</h2>
+  <ul>
+    <li>Seu nome (opcional, no PERFIL);</li>
+    <li>As configurações do jogo (qualidade gráfica, som, narração e dificuldade).</li>
+  </ul>
 
   <h2>O que não fazemos</h2>
   <ul>
-    <li>Não coletamos, não vendemos e não compartilhamos dados pessoais;</li>
+    <li>Não vendemos e não compartilhamos dados pessoais com terceiros;</li>
     <li>Não usamos anúncios, ferramentas de rastreamento ou de análise;</li>
     <li>Não acessamos localização, câmera, microfone, contatos ou arquivos do celular.</li>
   </ul>
 
   <h2>Compras</h2>
-  <p>Nesta versão, não há compras com dinheiro. Todo jogador novo começa com 400 moedas do jogo, que servem para contratar jogadores na loja do jogo. Se a compra de moedas for liberada, ela será feita pelo sistema de pagamento da Google Play, e esta política será atualizada antes.</p>
+  <p>Todo jogador novo começa com 400 moedas do jogo. Quem quiser mais pode comprar pacotes de moedas com dinheiro. A cobrança é feita só pela <b>Google Play</b>, com as formas de pagamento da sua conta Google; o Pênaltis 3D não recebe nem guarda dados de cartão, conta bancária ou Pix.</p>
+  <p>Depois que a Google Play confirma o pagamento, o nosso servidor pergunta à Google se a compra é verdadeira e credita as moedas na sua conta. Para isso, a Google nos informa só o pacote comprado, o código do pedido e se o pagamento foi concluído.</p>
+  <p><b>Atenção:</b> a conta do jogo é anônima e fica ligada a este aparelho. Se você desinstalar o jogo, limpar os dados dele ou apagar a conta online, as moedas e os jogadores comprados são perdidos. Reembolsos seguem as regras da Google Play.</p>
 
   <h2>Crianças</h2>
-  <p>O jogo não é direcionado a crianças menores de 13 anos e não coleta dados de nenhum usuário.</p>
+  <p>O jogo não é direcionado a crianças menores de 13 anos.</p>
 
   <h2>Como apagar os seus dados</h2>
-  <p>Desinstale o jogo ou, nas configurações do Android, abra Apps › Pênaltis 3D › Armazenamento › Limpar dados. Isso apaga tudo o que o jogo guardou.</p>
+  <ul>
+    <li><b>No jogo:</b> toque em PERFIL › <b>Apagar minha conta online</b>. Tudo o que está no servidor (código de amigo, time, cidade, amigos, desafios, partidas, campanha, moedas e jogadores comprados) é apagado na hora. O registro das compras (pacote, data e código do pedido) é mantido sem ligação com você, para evitar que o mesmo pagamento seja creditado duas vezes e para a contabilidade;</li>
+    <li><b>Sem o jogo instalado:</b> veja <a href="penaltis3d-apagar-conta.html">como pedir a exclusão da conta</a> ou mande um e-mail para <a href="mailto:trevu777@outlook.com">trevu777@outlook.com</a> com o seu código de amigo;</li>
+    <li>Desinstalar o jogo apaga o que está no celular.</li>
+  </ul>
 
   <h2>Mudanças nesta política</h2>
-  <p>Se o jogo ganhar partidas online, ranking ou compra de moedas, esta página será atualizada antes, explicando o que passa a ser enviado, para quê e como pedir a exclusão.</p>
+  <p>Se o jogo passar a enviar outros dados, esta página será atualizada antes.</p>
 
   <h2>Contato</h2>
   <p>Kaio Barbosa do Nascimento, desenvolvedor do Pênaltis 3D<br>E-mail: <a href="mailto:trevu777@outlook.com">trevu777@outlook.com</a></p>
 
-  <footer>Atualizada em 27 de novembro de 2026.</footer>
+  <footer>Atualizada em 1 de dezembro de 2026.</footer>
 </main>
 </body>
 </html>
