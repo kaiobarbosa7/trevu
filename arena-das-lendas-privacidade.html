@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena das Lendas – Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@600&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Página oficial do Arena das Lendas (mesmo formato das páginas do Pênaltis 3D, com as cores do jogo). */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1626);--ink:light-dark(#18202c,#e9edf3);--suave:light-dark(#5a6576,#a9b3c2);--linha:light-dark(#e3e7ee,#24324a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+header{background:#2a0a0a;color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+header .in,main{max-width:720px;margin:0 auto}
+h1{font:600 clamp(40px,7vw,56px)/1 Teko,sans-serif;margin:0;color:#ffb321;letter-spacing:.5px}
+header p{margin:8px 0 0;font-size:17px;opacity:.9}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 56px}
+.resumo{border-left:4px solid #ffb321;padding:12px 16px;background:light-dark(#fff2dc,#2a1a12);border-radius:0 6px 6px 0;font-size:17px}
+h2{font:600 28px/1.1 Teko,sans-serif;margin:32px 0 6px;color:light-dark(#2a0a0a,#ffb321)}
+ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--linha);color:var(--suave);font-size:15px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>ARENA DAS LENDAS</h1>
+  <p>Política de privacidade</p>
+</div></header>
+<main>
+  <p class="resumo"><b>Resumo:</b> o Arena das Lendas não pede e-mail nem senha e não mostra anúncios. As lutas contra o computador, o Modo Arcade, a loja e o treino funcionam só no celular. Para a <b>luta online ranqueada</b> e o <b>ranking mundial</b>, o jogo cria uma conta anônima e envia ao servidor só o necessário para isso funcionar. Você pode apagar a conta online quando quiser.</p>
+
+  <h2>O que vai para o servidor (modo online)</h2>
+  <ul>
+    <li>Um identificador anônimo do aparelho, criado automaticamente (sem e-mail, telefone ou senha);</li>
+    <li>O nome que você escolheu no PERFIL. Outros jogadores veem esse nome nas lutas online e no ranking;</li>
+    <li>Seus pontos no ranking, vitórias e derrotas online;</li>
+    <li>As lutas online: quem lutou contra quem, os lutadores escolhidos, o cenário, o resultado e os pontos ganhos ou perdidos;</li>
+    <li>Enquanto você procura adversário, um registro temporário na fila (apagado em menos de um minuto).</li>
+  </ul>
+  <p>Durante a luta, os botões apertados e a posição dos lutadores passam pelo servidor em tempo real só para chegar ao outro celular. Eles não são gravados.</p>
+  <p>Esses dados ficam no Supabase, serviço de banco de dados na nuvem usado só para o modo online funcionar. A conexão é criptografada (HTTPS).</p>
+
+  <h2>O que fica só no seu celular</h2>
+  <ul>
+    <li>Moedas, lutadores, cenários e efeitos liberados na loja (as moedas são do jogo e não são vendidas por dinheiro);</li>
+    <li>Vitórias e derrotas contra o computador e o progresso do Modo Arcade;</li>
+    <li>As configurações do jogo (som, vibração, gráficos e tamanho dos botões).</li>
+  </ul>
+
+  <h2>O que não fazemos</h2>
+  <ul>
+    <li>Não vendemos e não compartilhamos dados pessoais com terceiros;</li>
+    <li>Não usamos anúncios, ferramentas de rastreamento ou de análise;</li>
+    <li>Não acessamos localização, câmera, microfone, contatos ou arquivos do celular.</li>
+  </ul>
+
+  <h2>Crianças</h2>
+  <p>O jogo não é direcionado a crianças menores de 13 anos.</p>
+
+  <h2>Como apagar os seus dados</h2>
+  <ul>
+    <li><b>No jogo:</b> toque no seu nome (canto de cima, à esquerda) › <b>Apagar minha conta online</b> e confirme. Tudo o que está no servidor (nome, pontos, vitórias, derrotas e lutas online) é apagado na hora;</li>
+    <li><b>Sem o jogo instalado:</b> veja <a href="arena-das-lendas-apagar-conta.html">como pedir a exclusão</a> ou mande um e-mail para <a href="mailto:trevu777@outlook.com">trevu777@outlook.com</a>;</li>
+    <li>Desinstalar o jogo apaga o que está no celular.</li>
+  </ul>
+
+  <h2>Mudanças nesta política</h2>
+  <p>Se o jogo passar a enviar outros dados, esta página será atualizada antes.</p>
+
+  <footer>Kaio Barbosa do Nascimento (TREVU), desenvolvedor do Arena das Lendas<br>E-mail: trevu777@outlook.com<br>Atualizada em 8 de dezembro de 2026.</footer>
+</main>
+</body>
+</html>
