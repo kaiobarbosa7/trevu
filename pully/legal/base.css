@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0E0E13);--ink:light-dark(#1A1A22,#F2F2F7);--mute:light-dark(#55556A,#A1A1B5);--line:light-dark(#E4E4EC,#2A2A36);--acc:light-dark(#6D28D9,#C4B5FD)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:32px;line-height:1.15;margin:0 0 6px}
+h2{font-size:20px;margin:32px 0 8px}
+p,li{color:var(--ink)}
+.data{color:var(--mute);font-size:14px;margin:0 0 24px}
+.marca{font-weight:700;letter-spacing:4px;color:var(--acc);font-size:14px;margin-bottom:12px;display:block}
+a{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-size:14px}
+.caixa{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
